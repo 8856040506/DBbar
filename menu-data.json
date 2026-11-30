@@ -1,0 +1,388 @@
+{
+  "Khakhra": [
+    [
+      "Methi Khakhra",
+      112,
+      "khakhra"
+    ],
+    [
+      "Masala Khakhra",
+      112,
+      "khakhra"
+    ],
+    [
+      "Methi Masala Khakhra",
+      122,
+      "khakhra"
+    ],
+    [
+      "Mangroli Khakhra",
+      122,
+      "khakhra"
+    ],
+    [
+      "Sambhariya Khakhra",
+      150,
+      "khakhra"
+    ],
+    [
+      "Til Bajri Khakhra",
+      150,
+      "khakhra"
+    ],
+    [
+      "Nachni Khakhra",
+      150,
+      "khakhra"
+    ]
+  ],
+  "Bhakhri": [
+    [
+      "Plain Bhakhri",
+      100,
+      "bhakhri"
+    ],
+    [
+      "Methi Bhakhri",
+      105,
+      "bhakhri"
+    ],
+    [
+      "Jeera Bhakhri",
+      110,
+      "bhakhri"
+    ],
+    [
+      "Masala Bhakhri",
+      110,
+      "bhakhri"
+    ],
+    [
+      "Ragi Masala Bhakhri",
+      130,
+      "bhakhri"
+    ],
+    [
+      "Bajri Garlic Bhakhri",
+      130,
+      "bhakhri-garlic"
+    ]
+  ],
+  "Smruits": [
+    [
+      "Coco Mango Smruit",
+      180,
+      "smruits-mango"
+    ],
+    [
+      "Holi Smruit",
+      180,
+      "smoothie-strawberry"
+    ],
+    [
+      "Mango Strawberry Smruit",
+      180,
+      "smoothie-strawberry"
+    ]
+  ],
+  "Cooler": [
+    [
+      "Watermelon Mint",
+      100,
+      "cooler-watermelon"
+    ],
+    [
+      "Ginger Lemon",
+      70,
+      "cooler-lemon-mint"
+    ],
+    [
+      "Lemon Mint",
+      70,
+      "cooler-lemon-mint"
+    ],
+    [
+      "Ginger Lemon Mint",
+      70,
+      "cooler-lemon-mint"
+    ],
+    [
+      "Pineapple Mint",
+      135,
+      "juices-citrus"
+    ],
+    [
+      "Summer Fruit Drink",
+      110,
+      "fruit-bowl"
+    ],
+    [
+      "Cucumber Spinach Mint",
+      120,
+      "cooler-lemon-mint"
+    ],
+    [
+      "Cucumber Mint",
+      120,
+      "cooler-lemon-mint"
+    ]
+  ],
+  "Shots": [
+    [
+      "Jamun Shots",
+      50,
+      "shots-juice"
+    ],
+    [
+      "Guava Shots",
+      50,
+      "shots-juice"
+    ]
+  ],
+  "Slush": [
+    [
+      "Ginger Lemon Slush",
+      75,
+      "slush-lemon"
+    ],
+    [
+      "Ginger Lemon Mint Slush",
+      75,
+      "slush-lemon"
+    ],
+    [
+      "Lemon Mint Slush",
+      75,
+      "slush-lemon"
+    ],
+    [
+      "Chilli Guava Slush",
+      170,
+      "shots-juice"
+    ]
+  ],
+  "Juices": [
+    [
+      "Watermelon Juice",
+      100,
+      "cooler-watermelon"
+    ],
+    [
+      "Pulpy Green Grapes",
+      150,
+      "juices-mix"
+    ],
+    [
+      "Orange Juice",
+      170,
+      "juices-citrus"
+    ],
+    [
+      "Mosambi Juice",
+      140,
+      "juices-citrus"
+    ],
+    [
+      "Pineapple Juice",
+      135,
+      "juices-citrus"
+    ],
+    [
+      "Muskmelon Juice",
+      115,
+      "juices-mix"
+    ]
+  ],
+  "Aamras": [
+    [
+      "Aamras 150 Gm",
+      140,
+      "aamras"
+    ],
+    [
+      "Aamras 500 Gm",
+      300,
+      "aamras"
+    ]
+  ],
+  "Pudding": [
+    [
+      "Mango Coconut Chia Pudding",
+      150,
+      "pudding"
+    ],
+    [
+      "Chikoo Boba",
+      160,
+      "pudding"
+    ],
+    [
+      "Sitafal Boba",
+      170,
+      "pudding"
+    ]
+  ],
+  "Salads": [
+    [
+      "Beetroot Orange Feta Salad",
+      330,
+      "salad"
+    ],
+    [
+      "Apple Walnut Salad",
+      330,
+      "salad"
+    ],
+    [
+      "Pineapple Mint Salad",
+      165,
+      "fruit-bowl"
+    ],
+    [
+      "Kabuli Chana Thecha Salad",
+      145,
+      "salad"
+    ],
+    [
+      "Protein Salad",
+      195,
+      "salad"
+    ],
+    [
+      "Mix Fruit Salad",
+      150,
+      "fruit-bowl"
+    ],
+    [
+      "Quinoa Salad",
+      310,
+      "salad"
+    ],
+    [
+      "Watermelon Feta Salad",
+      240,
+      "cooler-watermelon"
+    ],
+    [
+      "Moongdal Kosambari",
+      250,
+      "salad"
+    ],
+    [
+      "Kala Chana Apple Salad",
+      270,
+      "salad"
+    ],
+    [
+      "Jowar Bowl Salad",
+      190,
+      "salad"
+    ],
+    [
+      "Pasta Salad",
+      280,
+      "salad"
+    ]
+  ],
+  "Smoothies": [
+    [
+      "Alphonso Mango Smoothie",
+      150,
+      "smoothie-mango"
+    ],
+    [
+      "Papaya Pineapple Smoothie",
+      150,
+      "smoothie-mango"
+    ],
+    [
+      "Avocado Banana Smoothie",
+      200,
+      "smoothie-strawberry"
+    ],
+    [
+      "Choco Banana Oats Smoothie",
+      200,
+      "smoothie-mango"
+    ],
+    [
+      "Papaya Smoothie",
+      150,
+      "smoothie-mango"
+    ],
+    [
+      "Blue Berry Smoothie",
+      270,
+      "smoothie-strawberry"
+    ],
+    [
+      "Chikoo Smoothie",
+      165,
+      "smoothie-mango"
+    ],
+    [
+      "Myndoli Banana Smoothie",
+      150,
+      "smoothie-mango"
+    ],
+    [
+      "Mango Strawberry Smoothie",
+      200,
+      "smoothie-strawberry"
+    ],
+    [
+      "D'Bbar Sunshine Smoothie",
+      165,
+      "smoothie-mango"
+    ],
+    [
+      "Tender Coconut Smoothie",
+      200,
+      "pudding"
+    ],
+    [
+      "Avocado Smoothie",
+      275,
+      "smoothie-strawberry"
+    ]
+  ],
+  "Soups": [
+    [
+      "Pasta Soup",
+      165,
+      "salad"
+    ],
+    [
+      "Sweet Corn Soup",
+      145,
+      "pudding"
+    ],
+    [
+      "Creamy Mushroom Soup",
+      210,
+      "pudding"
+    ]
+  ],
+  "Smoothie Bowls": [
+    [
+      "Mango Sitafal Smoothie Bowl",
+      340,
+      "fruit-bowl"
+    ],
+    [
+      "Classic Banana Strawberry Bowl",
+      290,
+      "fruit-bowl"
+    ],
+    [
+      "Mango Strawberry Smoothie Bowl",
+      350,
+      "smoothie-strawberry"
+    ],
+    [
+      "Choco Dates & Banana Smoothie Bowl",
+      340,
+      "fruit-bowl"
+    ]
+  ]
+}
